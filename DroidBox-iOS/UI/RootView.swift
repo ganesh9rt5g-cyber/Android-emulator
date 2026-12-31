@@ -55,7 +55,7 @@ public struct RootView: View {
 
 /// Secondary navigation hub exposing Network, VM Settings, Logs, Installed Apps, and About/Licenses.
 public struct SettingsHubView: View {
-    var body: some View {
+    public var body: some View {
         List {
             Section("Virtual Machine") {
                 NavigationLink("VM Status & Diagnostics") { VMStatusView() }
