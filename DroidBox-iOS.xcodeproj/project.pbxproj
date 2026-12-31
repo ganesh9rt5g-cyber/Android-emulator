@@ -1,0 +1,382 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D5DB0B6391427CDEF100A307 /* APKImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 174B04FC0038162FCCEFACE4 /* APKImportService.swift */; };
+		31E9C785E1DFC41AC50E4379 /* APKMetadataParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECD1DA438E6245C85D4787D3 /* APKMetadataParser.swift */; };
+		7AE4AD94DCFA358202DD5243 /* InstalledPackage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36D388E9B456BA0D90FE6789 /* InstalledPackage.swift */; };
+		9090B2F9F12823C988CC79A2 /* AndroidGuestProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0426AA7890917BFABD15BCF2 /* AndroidGuestProfile.swift */; };
+		98D03B16E8D79A7D437840C4 /* GuestControlChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EBCFAF231E4E30EBFF34E19 /* GuestControlChannel.swift */; };
+		9BA852351C0519572F5422FA /* GuestDisplaySurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBEE063A2534038702FED0A7 /* GuestDisplaySurface.swift */; };
+		48E6A1ACEFBAFC42FC22127A /* GuestInputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1338F3E5323FC04E0E6FA9BD /* GuestInputController.swift */; };
+		B3A680F2AD260FBAF122ADC7 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7811FAF4A66487D3B0B44C67 /* AppEnvironment.swift */; };
+		69E3584823AD0716C65654B8 /* DroidBoxApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F81D70172E925F809E104EE /* DroidBoxApp.swift */; };
+		B116D71B908B0777F57A262C /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24610C02B50C0CA09D5F6461 /* NetworkManager.swift */; };
+		D1698B67216DFD1485EAF14F /* NetworkMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A9849A0B15C6DA1A707D57C /* NetworkMode.swift */; };
+		C556ADB53AA96EA8370E294F /* StorageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 018A3B2D024BC40120C08511 /* StorageManager.swift */; };
+		B6E8FD7CF13C7185CA77AF35 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB769AF94C79568C03AF9528 /* RootView.swift */; };
+		58917CD2C69B2516B44397CE /* APKImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65737FD8E0E2E6624EC6DC21 /* APKImportView.swift */; };
+		A87A8C84EC2D057784CB7EB7 /* AboutLicensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26DA54B600FCBB425814DE6F /* AboutLicensesView.swift */; };
+		29B83F612CDA581A15A7A2FB /* AndroidDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEE228BF7110F15C3D96232D /* AndroidDisplayView.swift */; };
+		E5F37ADC71987024052BE1EC /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11304FE75F72F3D6750C5750 /* DashboardView.swift */; };
+		6FA3C537552E0AC63E98658E /* InstalledAppsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78FE8BBB52625897CE15571E /* InstalledAppsView.swift */; };
+		BEB17B37FA9D22AC4556EDCA /* LogsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F13A605624AF37F830E18279 /* LogsView.swift */; };
+		22AE8000D26A0846A9BF2D34 /* NetworkSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F96DC3C131FC4142E7F599B3 /* NetworkSettingsView.swift */; };
+		A17ACC5D4D446FB01F32C42D /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B682B663EEF3587B642F4C34 /* OnboardingView.swift */; };
+		49D9BF463BEDF17C0F275420 /* StartAndroidView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59021E8F18038CE39C39FD93 /* StartAndroidView.swift */; };
+		76976841BC4423604733C8E8 /* StorageManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 081991CDC1D06D11BC040381 /* StorageManagerView.swift */; };
+		6D9F3441AC4A0244CBBC1A80 /* VMSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABA26849DC5574B1D09A6C62 /* VMSettingsView.swift */; };
+		07B2CF913869C10E40D447D5 /* VMStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4876E4DC3E4AA0DE9E790EC6 /* VMStatusView.swift */; };
+		1A386EEE933994BCFFBA6E67 /* DroidBoxTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B442577607CA425918EEF4CE /* DroidBoxTheme.swift */; };
+		BB0D8B53CD1B3D57DB250A36 /* DiagnosticLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77342A3522940D7059426EF1 /* DiagnosticLogger.swift */; };
+		0B54B3F4A1C6BEC27ADD8A08 /* DroidBoxError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 262076A72B5CBFB7C8D9DEC4 /* DroidBoxError.swift */; };
+		9163431EA8513ABBB1D46505 /* DroidBoxViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0183228EBF5ACACAF41AB041 /* DroidBoxViewModel.swift */; };
+		B46F8431BF1258738F1E6C61 /* JITAuthorizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B3910B837CBB77DA5212010 /* JITAuthorizer.swift */; };
+		BFD0CA88EE548938C7B01C97 /* VMConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF27777CF397672280EAE644 /* VMConfiguration.swift */; };
+		39032D63CBC5BC260EC07CCA /* VMState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B34CF248E294FADDEBCDD92E /* VMState.swift */; };
+		1CE0FCEDAD62FB727250A25E /* VirtualizationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E091A6A6D9E5A2A56AF6796F /* VirtualizationEngine.swift */; };
+		4BD18DF646C3BBE356E82225 /* QEMUBridge.c in Sources */ = {isa = PBXBuildFile; fileRef = 6BA325BD5DFA57E12B9B6A61 /* QEMUBridge.c */; };
+		1FD0A4ECF15903924C106B41 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BDCDBFD131E895F8186792D7 /* Assets.xcassets */; };
+		C39EC011529F9F2734FB1321 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 264ED3DA19026ACBBB6594E4 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		174B04FC0038162FCCEFACE4 /* APKImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/APKManager/APKImportService.swift"; sourceTree = SOURCE_ROOT; };
+		ECD1DA438E6245C85D4787D3 /* APKMetadataParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/APKManager/APKMetadataParser.swift"; sourceTree = SOURCE_ROOT; };
+		36D388E9B456BA0D90FE6789 /* InstalledPackage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/APKManager/InstalledPackage.swift"; sourceTree = SOURCE_ROOT; };
+		0426AA7890917BFABD15BCF2 /* AndroidGuestProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/AndroidGuest/AndroidGuestProfile.swift"; sourceTree = SOURCE_ROOT; };
+		8EBCFAF231E4E30EBFF34E19 /* GuestControlChannel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/AndroidGuest/GuestControlChannel.swift"; sourceTree = SOURCE_ROOT; };
+		DBEE063A2534038702FED0A7 /* GuestDisplaySurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/AndroidGuest/GuestDisplaySurface.swift"; sourceTree = SOURCE_ROOT; };
+		1338F3E5323FC04E0E6FA9BD /* GuestInputController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/AndroidGuest/GuestInputController.swift"; sourceTree = SOURCE_ROOT; };
+		7811FAF4A66487D3B0B44C67 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/App/AppEnvironment.swift"; sourceTree = SOURCE_ROOT; };
+		8F81D70172E925F809E104EE /* DroidBoxApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/App/DroidBoxApp.swift"; sourceTree = SOURCE_ROOT; };
+		24610C02B50C0CA09D5F6461 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Networking/NetworkManager.swift"; sourceTree = SOURCE_ROOT; };
+		0A9849A0B15C6DA1A707D57C /* NetworkMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Networking/NetworkMode.swift"; sourceTree = SOURCE_ROOT; };
+		018A3B2D024BC40120C08511 /* StorageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Storage/StorageManager.swift"; sourceTree = SOURCE_ROOT; };
+		BB769AF94C79568C03AF9528 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/RootView.swift"; sourceTree = SOURCE_ROOT; };
+		65737FD8E0E2E6624EC6DC21 /* APKImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/APKImportView.swift"; sourceTree = SOURCE_ROOT; };
+		26DA54B600FCBB425814DE6F /* AboutLicensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/AboutLicensesView.swift"; sourceTree = SOURCE_ROOT; };
+		DEE228BF7110F15C3D96232D /* AndroidDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/AndroidDisplayView.swift"; sourceTree = SOURCE_ROOT; };
+		11304FE75F72F3D6750C5750 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/DashboardView.swift"; sourceTree = SOURCE_ROOT; };
+		78FE8BBB52625897CE15571E /* InstalledAppsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/InstalledAppsView.swift"; sourceTree = SOURCE_ROOT; };
+		F13A605624AF37F830E18279 /* LogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/LogsView.swift"; sourceTree = SOURCE_ROOT; };
+		F96DC3C131FC4142E7F599B3 /* NetworkSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/NetworkSettingsView.swift"; sourceTree = SOURCE_ROOT; };
+		B682B663EEF3587B642F4C34 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/OnboardingView.swift"; sourceTree = SOURCE_ROOT; };
+		59021E8F18038CE39C39FD93 /* StartAndroidView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/StartAndroidView.swift"; sourceTree = SOURCE_ROOT; };
+		081991CDC1D06D11BC040381 /* StorageManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/StorageManagerView.swift"; sourceTree = SOURCE_ROOT; };
+		ABA26849DC5574B1D09A6C62 /* VMSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/VMSettingsView.swift"; sourceTree = SOURCE_ROOT; };
+		4876E4DC3E4AA0DE9E790EC6 /* VMStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Screens/VMStatusView.swift"; sourceTree = SOURCE_ROOT; };
+		B442577607CA425918EEF4CE /* DroidBoxTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/UI/Theme/DroidBoxTheme.swift"; sourceTree = SOURCE_ROOT; };
+		77342A3522940D7059426EF1 /* DiagnosticLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Utilities/DiagnosticLogger.swift"; sourceTree = SOURCE_ROOT; };
+		262076A72B5CBFB7C8D9DEC4 /* DroidBoxError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Utilities/DroidBoxError.swift"; sourceTree = SOURCE_ROOT; };
+		0183228EBF5ACACAF41AB041 /* DroidBoxViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/ViewModels/DroidBoxViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		0B3910B837CBB77DA5212010 /* JITAuthorizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Virtualization/JITAuthorizer.swift"; sourceTree = SOURCE_ROOT; };
+		FF27777CF397672280EAE644 /* VMConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Virtualization/VMConfiguration.swift"; sourceTree = SOURCE_ROOT; };
+		B34CF248E294FADDEBCDD92E /* VMState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Virtualization/VMState.swift"; sourceTree = SOURCE_ROOT; };
+		E091A6A6D9E5A2A56AF6796F /* VirtualizationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DroidBox-iOS/Virtualization/VirtualizationEngine.swift"; sourceTree = SOURCE_ROOT; };
+		6BA325BD5DFA57E12B9B6A61 /* QEMUBridge.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "DroidBox-iOS/Virtualization/QEMUBridge.c"; sourceTree = SOURCE_ROOT; };
+		333827B2D38FDD6A909C5AAE /* DroidBox-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "DroidBox-iOS/Virtualization/DroidBox-Bridging-Header.h"; sourceTree = SOURCE_ROOT; };
+		7BE251158F0D06A890D4AA1A /* QEMUBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "DroidBox-iOS/Virtualization/QEMUBridge.h"; sourceTree = SOURCE_ROOT; };
+		BDCDBFD131E895F8186792D7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "DroidBox-iOS/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		264ED3DA19026ACBBB6594E4 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "DroidBox-iOS/Resources/LaunchScreen.storyboard"; sourceTree = SOURCE_ROOT; };
+		64357B2DA209FA4D2F2BD3C3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "DroidBox-iOS/Info.plist"; sourceTree = SOURCE_ROOT; };
+		9A760EA6D3FDC42B4FBC9611 /* DroidBox-iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DroidBox-iOS/DroidBox-iOS.entitlements"; sourceTree = SOURCE_ROOT; };
+		36992FD9EFCC35941EC8F506 /* DroidBox-iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "DroidBox-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		68ED96E173B8E85EFF925036 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		870B3294C0CBD48AF6BBCC1B = {
+			isa = PBXGroup;
+			children = (
+				B7D6513B1BF1E9F334D6E120 /* DroidBox-iOS */,
+				615B463D1028E4E24B674CF7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B7D6513B1BF1E9F334D6E120 /* DroidBox-iOS */ = {
+			isa = PBXGroup;
+			children = (
+				174B04FC0038162FCCEFACE4 /* APKImportService.swift */,
+				ECD1DA438E6245C85D4787D3 /* APKMetadataParser.swift */,
+				36D388E9B456BA0D90FE6789 /* InstalledPackage.swift */,
+				0426AA7890917BFABD15BCF2 /* AndroidGuestProfile.swift */,
+				8EBCFAF231E4E30EBFF34E19 /* GuestControlChannel.swift */,
+				DBEE063A2534038702FED0A7 /* GuestDisplaySurface.swift */,
+				1338F3E5323FC04E0E6FA9BD /* GuestInputController.swift */,
+				7811FAF4A66487D3B0B44C67 /* AppEnvironment.swift */,
+				8F81D70172E925F809E104EE /* DroidBoxApp.swift */,
+				24610C02B50C0CA09D5F6461 /* NetworkManager.swift */,
+				0A9849A0B15C6DA1A707D57C /* NetworkMode.swift */,
+				018A3B2D024BC40120C08511 /* StorageManager.swift */,
+				BB769AF94C79568C03AF9528 /* RootView.swift */,
+				65737FD8E0E2E6624EC6DC21 /* APKImportView.swift */,
+				26DA54B600FCBB425814DE6F /* AboutLicensesView.swift */,
+				DEE228BF7110F15C3D96232D /* AndroidDisplayView.swift */,
+				11304FE75F72F3D6750C5750 /* DashboardView.swift */,
+				78FE8BBB52625897CE15571E /* InstalledAppsView.swift */,
+				F13A605624AF37F830E18279 /* LogsView.swift */,
+				F96DC3C131FC4142E7F599B3 /* NetworkSettingsView.swift */,
+				B682B663EEF3587B642F4C34 /* OnboardingView.swift */,
+				59021E8F18038CE39C39FD93 /* StartAndroidView.swift */,
+				081991CDC1D06D11BC040381 /* StorageManagerView.swift */,
+				ABA26849DC5574B1D09A6C62 /* VMSettingsView.swift */,
+				4876E4DC3E4AA0DE9E790EC6 /* VMStatusView.swift */,
+				B442577607CA425918EEF4CE /* DroidBoxTheme.swift */,
+				77342A3522940D7059426EF1 /* DiagnosticLogger.swift */,
+				262076A72B5CBFB7C8D9DEC4 /* DroidBoxError.swift */,
+				0183228EBF5ACACAF41AB041 /* DroidBoxViewModel.swift */,
+				0B3910B837CBB77DA5212010 /* JITAuthorizer.swift */,
+				FF27777CF397672280EAE644 /* VMConfiguration.swift */,
+				B34CF248E294FADDEBCDD92E /* VMState.swift */,
+				E091A6A6D9E5A2A56AF6796F /* VirtualizationEngine.swift */,
+				6BA325BD5DFA57E12B9B6A61 /* QEMUBridge.c */,
+				333827B2D38FDD6A909C5AAE /* DroidBox-Bridging-Header.h */,
+				7BE251158F0D06A890D4AA1A /* QEMUBridge.h */,
+				BDCDBFD131E895F8186792D7 /* Assets.xcassets */,
+				264ED3DA19026ACBBB6594E4 /* LaunchScreen.storyboard */,
+				64357B2DA209FA4D2F2BD3C3 /* Info.plist */,
+				9A760EA6D3FDC42B4FBC9611 /* DroidBox-iOS.entitlements */,
+			);
+			name = "DroidBox-iOS";
+			sourceTree = "<group>";
+		};
+		615B463D1028E4E24B674CF7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				36992FD9EFCC35941EC8F506 /* DroidBox-iOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FC62C2AA1F94B6745684DB80 /* DroidBox-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 26238C8DD5E3F9B8502FDA38 /* Build configuration list for PBXNativeTarget "DroidBox-iOS" */;
+			buildPhases = (
+				2A976C55E781D531D45C10A3 /* Sources */,
+				68ED96E173B8E85EFF925036 /* Frameworks */,
+				D358F9953273580C5B97B1E2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "DroidBox-iOS";
+			productName = "DroidBox-iOS";
+			productReference = 36992FD9EFCC35941EC8F506 /* DroidBox-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					FC62C2AA1F94B6745684DB80 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 0224CAEDAAABD30789C27368 /* Build configuration list for PBXProject "DroidBox-iOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 870B3294C0CBD48AF6BBCC1B;
+			productRefGroup = 615B463D1028E4E24B674CF7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC62C2AA1F94B6745684DB80 /* DroidBox-iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D358F9953273580C5B97B1E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FD0A4ECF15903924C106B41 /* Assets.xcassets in Resources */,
+				C39EC011529F9F2734FB1321 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A976C55E781D531D45C10A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5DB0B6391427CDEF100A307 /* APKImportService.swift in Sources */,
+				31E9C785E1DFC41AC50E4379 /* APKMetadataParser.swift in Sources */,
+				7AE4AD94DCFA358202DD5243 /* InstalledPackage.swift in Sources */,
+				9090B2F9F12823C988CC79A2 /* AndroidGuestProfile.swift in Sources */,
+				98D03B16E8D79A7D437840C4 /* GuestControlChannel.swift in Sources */,
+				9BA852351C0519572F5422FA /* GuestDisplaySurface.swift in Sources */,
+				48E6A1ACEFBAFC42FC22127A /* GuestInputController.swift in Sources */,
+				B3A680F2AD260FBAF122ADC7 /* AppEnvironment.swift in Sources */,
+				69E3584823AD0716C65654B8 /* DroidBoxApp.swift in Sources */,
+				B116D71B908B0777F57A262C /* NetworkManager.swift in Sources */,
+				D1698B67216DFD1485EAF14F /* NetworkMode.swift in Sources */,
+				C556ADB53AA96EA8370E294F /* StorageManager.swift in Sources */,
+				B6E8FD7CF13C7185CA77AF35 /* RootView.swift in Sources */,
+				58917CD2C69B2516B44397CE /* APKImportView.swift in Sources */,
+				A87A8C84EC2D057784CB7EB7 /* AboutLicensesView.swift in Sources */,
+				29B83F612CDA581A15A7A2FB /* AndroidDisplayView.swift in Sources */,
+				E5F37ADC71987024052BE1EC /* DashboardView.swift in Sources */,
+				6FA3C537552E0AC63E98658E /* InstalledAppsView.swift in Sources */,
+				BEB17B37FA9D22AC4556EDCA /* LogsView.swift in Sources */,
+				22AE8000D26A0846A9BF2D34 /* NetworkSettingsView.swift in Sources */,
+				A17ACC5D4D446FB01F32C42D /* OnboardingView.swift in Sources */,
+				49D9BF463BEDF17C0F275420 /* StartAndroidView.swift in Sources */,
+				76976841BC4423604733C8E8 /* StorageManagerView.swift in Sources */,
+				6D9F3441AC4A0244CBBC1A80 /* VMSettingsView.swift in Sources */,
+				07B2CF913869C10E40D447D5 /* VMStatusView.swift in Sources */,
+				1A386EEE933994BCFFBA6E67 /* DroidBoxTheme.swift in Sources */,
+				BB0D8B53CD1B3D57DB250A36 /* DiagnosticLogger.swift in Sources */,
+				0B54B3F4A1C6BEC27ADD8A08 /* DroidBoxError.swift in Sources */,
+				9163431EA8513ABBB1D46505 /* DroidBoxViewModel.swift in Sources */,
+				B46F8431BF1258738F1E6C61 /* JITAuthorizer.swift in Sources */,
+				BFD0CA88EE548938C7B01C97 /* VMConfiguration.swift in Sources */,
+				39032D63CBC5BC260EC07CCA /* VMState.swift in Sources */,
+				1CE0FCEDAD62FB727250A25E /* VirtualizationEngine.swift in Sources */,
+				4BD18DF646C3BBE356E82225 /* QEMUBridge.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DFB13D99B3D783501F5DD49A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"DROIDBOX_HAVE_LIBQEMU=0",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2D159A879BE1786B50983C0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DROIDBOX_HAVE_LIBQEMU=0",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		F956CB243E78E3A9AE76A830 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "DroidBox-iOS/DroidBox-iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "DroidBox-iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidbox.ios.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "DroidBox-iOS/Virtualization/DroidBox-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A95D37F7B8949BCCBB276DA9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "DroidBox-iOS/DroidBox-iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "DroidBox-iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidbox.ios.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "DroidBox-iOS/Virtualization/DroidBox-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0224CAEDAAABD30789C27368 /* Build configuration list for PBXProject "DroidBox-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DFB13D99B3D783501F5DD49A /* Debug */,
+				2D159A879BE1786B50983C0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		26238C8DD5E3F9B8502FDA38 /* Build configuration list for PBXNativeTarget "DroidBox-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F956CB243E78E3A9AE76A830 /* Debug */,
+				A95D37F7B8949BCCBB276DA9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
